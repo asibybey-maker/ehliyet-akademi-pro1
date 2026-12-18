@@ -1,0 +1,62 @@
+name: Android APK Oluştur
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  apk:
+    name: APK derle
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      - name: Node.js 22 kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Java 21 kur
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Android SDK kur
+        uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools platforms;android-36 build-tools;36.0.0"
+
+      - name: Uygulama kaynağını indir
+        run: |
+          set -e
+          curl -fsSL -o /tmp/app-source.zip "https://ehliyet-akademi-pro-xlcp4y-preview.freebuff.site/app-source.zip"
+          unzip -q /tmp/app-source.zip -d app
+          mkdir -p www
+          mv app/index.html app/manifest.webmanifest app/sw.js app/icon.svg app/src www/
+          cp app/capacitor.config.json .
+
+      - name: Capacitor araçlarını kur
+        run: |
+          npm init -y > /dev/null
+          npm install --no-audit --no-fund @capacitor/core@8.7.1 @capacitor/cli@8.7.1 @capacitor/android@8.7.1
+
+      - name: Android projesini oluştur
+        run: |
+          npx cap add android
+          npx cap sync android
+
+      - name: APK derle
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: APK'yı indirilebilir yap
+        uses: actions/upload-artifact@v4
+        with:
+          name: ehliyet-akademi-pro-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30
