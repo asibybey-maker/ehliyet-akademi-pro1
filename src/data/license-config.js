@@ -1,6 +1,20 @@
 // KARA-MOD lisans yapılandırması.
 // Sunucu adresi: Google Apps Script web uygulaması (ücretsiz).
-export const LICENSE_SERVER = 'https://script.google.com/macros/s/AKfycbzf1xpeHmHzn6YKiTvIKTsXjHO6YEEkMm6UgCB5PQ9pwrF5MDqZrNL9Xf8mXVmjtL9WZw/exec';
+// Adres düz metin olarak yazılmaz; Base64 ile kodlanır ve dört parçaya bölünür.
+// Not: Base64 gizleme (obfuscation) sağlar, gerçek şifreleme değildir.
+const LICENSE_SERVER_B64_PARTS = [
+  'aHR0cHM6Ly9zY3JpcHQuZ29vZ2xlLmNvbS9tYW',
+  'Nyb3Mvcy9BS2Z5Y2J6ZjF4cGVIbUh6bjZZS2lU',
+  'dklLVHNYakhPNllFRWtNbTZVZ0NCNVBROXB3ck',
+  'Y1TURxWnJOTDlYZjhtWFZtanRMOVdady9leGVj',
+];
+function decodeLicenseServer() {
+  try {
+    const bin = atob(LICENSE_SERVER_B64_PARTS.join(''));
+    return bin.startsWith('https://') ? bin : '';
+  } catch { return ''; }
+}
+export const LICENSE_SERVER = decodeLicenseServer();
 
 // Sunucunun lisans belgelerini imzaladığı RSA-2048 açık anahtarı.
 // Gizli anahtar burada YOKTUR; yalnızca sunucuda (Apps Script) bulunur.

@@ -1,4 +1,4 @@
-const CACHE = 'ehliyet-pro-v5';
+const CACHE = 'ehliyet-pro-v6';
 const ASSETS = [
   '/', '/index.html', '/manifest.webmanifest', '/icon.svg', '/src/styles.css', '/src/main.js',
   '/src/license.js', '/src/views/license.js', '/src/data/license-config.js',
