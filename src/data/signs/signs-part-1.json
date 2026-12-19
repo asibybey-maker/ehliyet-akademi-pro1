@@ -1,0 +1,2002 @@
+[
+ {
+  "code": "W-01-50",
+  "name": "Sağa Tehlikeli Viraj — 50 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride sağa doğru tehlikeli bir viraj olduğunu bildirir. Tehlike levhada belirtilen 50 m ileridedir.",
+  "ruleTip": "Viraja girmeden önce hızı düşür, virajda fren yapma. Uyarı mesafesi kısadır; hızını hemen düşür.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-05-50",
+  "name": "Tehlikeli Eğim (İniş) — 50 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride tehlikeli bir iniş olduğunu bildirir. Tehlike levhada belirtilen 50 m ileridedir.",
+  "ruleTip": "Düşük vites ve motor freni kullan. Uyarı mesafesi kısadır; hızını hemen düşür.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-09-50",
+  "name": "Kaygan Yol — 50 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolun kaygan olduğunu bildirir. Tehlike levhada belirtilen 50 m ileridedir.",
+  "ruleTip": "Hızını düşür, ani fren ve manevradan kaçın. Uyarı mesafesi kısadır; hızını hemen düşür.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-13-50",
+  "name": "Yandan Rüzgar — 50 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolda kuvvetli yan rüzgar olabileceğini bildirir. Tehlike levhada belirtilen 50 m ileridedir.",
+  "ruleTip": "Direksiyonu sıkı tut, ani şerit değiştirme. Uyarı mesafesi kısadır; hızını hemen düşür.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-17-50",
+  "name": "İki Yönlü Trafik — 50 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolun iki yönlü olduğunu bildirir. Tehlike levhada belirtilen 50 m ileridedir.",
+  "ruleTip": "Karşıdan araç gelebileceğini hesaba kat. Uyarı mesafesi kısadır; hızını hemen düşür.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-21-50",
+  "name": "Yaya Geçidi — 50 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride yaya geçidi olduğunu bildirir. Tehlike levhada belirtilen 50 m ileridedir.",
+  "ruleTip": "Yavaşla, yayalara yol ver. Uyarı mesafesi kısadır; hızını hemen düşür.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-25-50",
+  "name": "Yabani Hayvan Geçidi — 50 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolda yabani hayvan bulunabileceğini bildirir. Tehlike levhada belirtilen 50 m ileridedir.",
+  "ruleTip": "Hızı düşür, korna çalma. Uyarı mesafesi kısadır; hızını hemen düşür.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-29-50",
+  "name": "Yol Çalışması — 50 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride yolda çalışma olduğunu bildirir. Tehlike levhada belirtilen 50 m ileridedir.",
+  "ruleTip": "Geçici işaretlere ve hız sınırına uy. Uyarı mesafesi kısadır; hızını hemen düşür.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-33-50",
+  "name": "Tünel — 50 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride tünel başlangıcı olduğunu bildirir. Tehlike levhada belirtilen 50 m ileridedir.",
+  "ruleTip": "Farlarını yak, hızını sabit tut. Uyarı mesafesi kısadır; hızını hemen düşür.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-01-100",
+  "name": "Sağa Tehlikeli Viraj — 100 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride sağa doğru tehlikeli bir viraj olduğunu bildirir. Tehlike levhada belirtilen 100 m ileridedir.",
+  "ruleTip": "Viraja girmeden önce hızı düşür, virajda fren yapma. Fren mesafeni artır, dikkatini topla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-05-100",
+  "name": "Tehlikeli Eğim (İniş) — 100 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride tehlikeli bir iniş olduğunu bildirir. Tehlike levhada belirtilen 100 m ileridedir.",
+  "ruleTip": "Düşük vites ve motor freni kullan. Fren mesafeni artır, dikkatini topla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-09-100",
+  "name": "Kaygan Yol — 100 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolun kaygan olduğunu bildirir. Tehlike levhada belirtilen 100 m ileridedir.",
+  "ruleTip": "Hızını düşür, ani fren ve manevradan kaçın. Fren mesafeni artır, dikkatini topla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-13-100",
+  "name": "Yandan Rüzgar — 100 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolda kuvvetli yan rüzgar olabileceğini bildirir. Tehlike levhada belirtilen 100 m ileridedir.",
+  "ruleTip": "Direksiyonu sıkı tut, ani şerit değiştirme. Fren mesafeni artır, dikkatini topla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-17-100",
+  "name": "İki Yönlü Trafik — 100 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolun iki yönlü olduğunu bildirir. Tehlike levhada belirtilen 100 m ileridedir.",
+  "ruleTip": "Karşıdan araç gelebileceğini hesaba kat. Fren mesafeni artır, dikkatini topla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-21-100",
+  "name": "Yaya Geçidi — 100 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride yaya geçidi olduğunu bildirir. Tehlike levhada belirtilen 100 m ileridedir.",
+  "ruleTip": "Yavaşla, yayalara yol ver. Fren mesafeni artır, dikkatini topla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-25-100",
+  "name": "Yabani Hayvan Geçidi — 100 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolda yabani hayvan bulunabileceğini bildirir. Tehlike levhada belirtilen 100 m ileridedir.",
+  "ruleTip": "Hızı düşür, korna çalma. Fren mesafeni artır, dikkatini topla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-29-100",
+  "name": "Yol Çalışması — 100 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride yolda çalışma olduğunu bildirir. Tehlike levhada belirtilen 100 m ileridedir.",
+  "ruleTip": "Geçici işaretlere ve hız sınırına uy. Fren mesafeni artır, dikkatini topla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-33-100",
+  "name": "Tünel — 100 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride tünel başlangıcı olduğunu bildirir. Tehlike levhada belirtilen 100 m ileridedir.",
+  "ruleTip": "Farlarını yak, hızını sabit tut. Fren mesafeni artır, dikkatini topla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-01-150",
+  "name": "Sağa Tehlikeli Viraj — 150 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride sağa doğru tehlikeli bir viraj olduğunu bildirir. Tehlike levhada belirtilen 150 m ileridedir.",
+  "ruleTip": "Viraja girmeden önce hızı düşür, virajda fren yapma. Hızını kademeli olarak azalt.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-05-150",
+  "name": "Tehlikeli Eğim (İniş) — 150 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride tehlikeli bir iniş olduğunu bildirir. Tehlike levhada belirtilen 150 m ileridedir.",
+  "ruleTip": "Düşük vites ve motor freni kullan. Hızını kademeli olarak azalt.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-09-150",
+  "name": "Kaygan Yol — 150 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolun kaygan olduğunu bildirir. Tehlike levhada belirtilen 150 m ileridedir.",
+  "ruleTip": "Hızını düşür, ani fren ve manevradan kaçın. Hızını kademeli olarak azalt.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-13-150",
+  "name": "Yandan Rüzgar — 150 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolda kuvvetli yan rüzgar olabileceğini bildirir. Tehlike levhada belirtilen 150 m ileridedir.",
+  "ruleTip": "Direksiyonu sıkı tut, ani şerit değiştirme. Hızını kademeli olarak azalt.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-17-150",
+  "name": "İki Yönlü Trafik — 150 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolun iki yönlü olduğunu bildirir. Tehlike levhada belirtilen 150 m ileridedir.",
+  "ruleTip": "Karşıdan araç gelebileceğini hesaba kat. Hızını kademeli olarak azalt.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-21-150",
+  "name": "Yaya Geçidi — 150 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride yaya geçidi olduğunu bildirir. Tehlike levhada belirtilen 150 m ileridedir.",
+  "ruleTip": "Yavaşla, yayalara yol ver. Hızını kademeli olarak azalt.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-25-150",
+  "name": "Yabani Hayvan Geçidi — 150 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolda yabani hayvan bulunabileceğini bildirir. Tehlike levhada belirtilen 150 m ileridedir.",
+  "ruleTip": "Hızı düşür, korna çalma. Hızını kademeli olarak azalt.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-29-150",
+  "name": "Yol Çalışması — 150 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride yolda çalışma olduğunu bildirir. Tehlike levhada belirtilen 150 m ileridedir.",
+  "ruleTip": "Geçici işaretlere ve hız sınırına uy. Hızını kademeli olarak azalt.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-33-150",
+  "name": "Tünel — 150 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride tünel başlangıcı olduğunu bildirir. Tehlike levhada belirtilen 150 m ileridedir.",
+  "ruleTip": "Farlarını yak, hızını sabit tut. Hızını kademeli olarak azalt.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-01-200",
+  "name": "Sağa Tehlikeli Viraj — 200 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride sağa doğru tehlikeli bir viraj olduğunu bildirir. Tehlike levhada belirtilen 200 m ileridedir.",
+  "ruleTip": "Viraja girmeden önce hızı düşür, virajda fren yapma. Yol durumunu gözlemeye başla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-05-200",
+  "name": "Tehlikeli Eğim (İniş) — 200 m",
+  "group": "Tehlike Uyarı",
+  "description": "İleride tehlikeli bir iniş olduğunu bildirir. Tehlike levhada belirtilen 200 m ileridedir.",
+  "ruleTip": "Düşük vites ve motor freni kullan. Yol durumunu gözlemeye başla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-09-200",
+  "name": "Kaygan Yol — 200 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolun kaygan olduğunu bildirir. Tehlike levhada belirtilen 200 m ileridedir.",
+  "ruleTip": "Hızını düşür, ani fren ve manevradan kaçın. Yol durumunu gözlemeye başla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-13-200",
+  "name": "Yandan Rüzgar — 200 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolda kuvvetli yan rüzgar olabileceğini bildirir. Tehlike levhada belirtilen 200 m ileridedir.",
+  "ruleTip": "Direksiyonu sıkı tut, ani şerit değiştirme. Yol durumunu gözlemeye başla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "W-17-200",
+  "name": "İki Yönlü Trafik — 200 m",
+  "group": "Tehlike Uyarı",
+  "description": "Yolun iki yönlü olduğunu bildirir. Tehlike levhada belirtilen 200 m ileridedir.",
+  "ruleTip": "Karşıdan araç gelebileceğini hesaba kat. Yol durumunu gözlemeye başla.",
+  "imageUrl": "assets/signs/tehlike-uyari.svg"
+ },
+ {
+  "code": "T-04-hi",
+  "name": "Azami Hız Sınırı 50 — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en fazla 50 km/saat hızla gidilebilir. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "Hızını 50 km/saatin altında tut. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-08-hi",
+  "name": "Azami Hız Sınırı 120 — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en fazla 120 km/saat hızla gidilebilir. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "Hızını 120 km/saatin altında tut. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-12-hi",
+  "name": "Uzunluk Sınırı — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Belirtilen uzunluğu aşan araçların girmesi yasaktır. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "Aracının uzunluğunu kontrol et. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-16-hi",
+  "name": "Geri Dönmek Yasaktır — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda U dönüşü yapılamaz. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "Geri dönme, uygun kavşağı kullan. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-20-hi",
+  "name": "Kamyon Giremez — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Bu yola kamyonlar giremez. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "Kamyonla bu yola girme. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-24-hi",
+  "name": "Yaya Giremez — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Bu yola yayalar giremez. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "Yaya olarak bu yola girme. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-28-hi",
+  "name": "Park Etmek Yasaktır — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Bu alanda park etmek yasaktır. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "Bu alana park etme. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-32-hi",
+  "name": "Mecburi Yön: İleri ve Sağa — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Sürücü ileri gidebilir veya sağa donebilir. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "İleri veya sağa yönel. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-36-hi",
+  "name": "Asgari Hız Sınırı 30 — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en az 30 km/saat hızla gidilmelidir. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "Hızını 30 km/saatin altına düşürme. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-40-hi",
+  "name": "Yol Ver Levhası — Hafta içi",
+  "group": "Trafik Tanzim",
+  "description": "Yandan ve karşıdan gelen araçlara yol verilir. Kural hafta içi günlerde uygulanır.",
+  "ruleTip": "Gerekirse durup yol ver. Hafta içi bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-04-hs",
+  "name": "Azami Hız Sınırı 50 — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en fazla 50 km/saat hızla gidilebilir. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "Hızını 50 km/saatin altında tut. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-08-hs",
+  "name": "Azami Hız Sınırı 120 — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en fazla 120 km/saat hızla gidilebilir. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "Hızını 120 km/saatin altında tut. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-12-hs",
+  "name": "Uzunluk Sınırı — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Belirtilen uzunluğu aşan araçların girmesi yasaktır. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "Aracının uzunluğunu kontrol et. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-16-hs",
+  "name": "Geri Dönmek Yasaktır — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda U dönüşü yapılamaz. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "Geri dönme, uygun kavşağı kullan. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-20-hs",
+  "name": "Kamyon Giremez — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Bu yola kamyonlar giremez. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "Kamyonla bu yola girme. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-24-hs",
+  "name": "Yaya Giremez — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Bu yola yayalar giremez. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "Yaya olarak bu yola girme. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-28-hs",
+  "name": "Park Etmek Yasaktır — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Bu alanda park etmek yasaktır. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "Bu alana park etme. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-32-hs",
+  "name": "Mecburi Yön: İleri ve Sağa — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Sürücü ileri gidebilir veya sağa donebilir. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "İleri veya sağa yönel. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-36-hs",
+  "name": "Asgari Hız Sınırı 30 — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en az 30 km/saat hızla gidilmelidir. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "Hızını 30 km/saatin altına düşürme. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-40-hs",
+  "name": "Yol Ver Levhası — Hafta sonu",
+  "group": "Trafik Tanzim",
+  "description": "Yandan ve karşıdan gelen araçlara yol verilir. Kural hafta sonu günlerde uygulanır.",
+  "ruleTip": "Gerekirse durup yol ver. Hafta sonu bu kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-04-ok",
+  "name": "Azami Hız Sınırı 50 — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en fazla 50 km/saat hızla gidilebilir. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "Hızını 50 km/saatin altında tut. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-08-ok",
+  "name": "Azami Hız Sınırı 120 — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en fazla 120 km/saat hızla gidilebilir. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "Hızını 120 km/saatin altında tut. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-12-ok",
+  "name": "Uzunluk Sınırı — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Belirtilen uzunluğu aşan araçların girmesi yasaktır. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "Aracının uzunluğunu kontrol et. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-16-ok",
+  "name": "Geri Dönmek Yasaktır — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda U dönüşü yapılamaz. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "Geri dönme, uygun kavşağı kullan. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-20-ok",
+  "name": "Kamyon Giremez — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Bu yola kamyonlar giremez. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "Kamyonla bu yola girme. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-24-ok",
+  "name": "Yaya Giremez — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Bu yola yayalar giremez. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "Yaya olarak bu yola girme. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-28-ok",
+  "name": "Park Etmek Yasaktır — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Bu alanda park etmek yasaktır. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "Bu alana park etme. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-32-ok",
+  "name": "Mecburi Yön: İleri ve Sağa — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Sürücü ileri gidebilir veya sağa donebilir. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "İleri veya sağa yönel. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-36-ok",
+  "name": "Asgari Hız Sınırı 30 — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en az 30 km/saat hızla gidilmelidir. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "Hızını 30 km/saatin altına düşürme. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-40-ok",
+  "name": "Yol Ver Levhası — Okul saatlerinde",
+  "group": "Trafik Tanzim",
+  "description": "Yandan ve karşıdan gelen araçlara yol verilir. Kural okul giriş-çıkış saatlerinde uygulanır.",
+  "ruleTip": "Gerekirse durup yol ver. Okul saatlerinde kurala mutlaka uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "T-04-ge",
+  "name": "Azami Hız Sınırı 50 — Gece 22.00-06.00",
+  "group": "Trafik Tanzim",
+  "description": "Bu yolda en fazla 50 km/saat hızla gidilebilir. Kural gece belirtilen saat aralığında uygulanır.",
+  "ruleTip": "Hızını 50 km/saatin altında tut. Gece saatlerinde kurala uy.",
+  "imageUrl": "assets/signs/trafik-tanzim.svg"
+ },
+ {
+  "code": "B-03-sag",
+  "name": "Otopark — Sağ yön",
+  "group": "Bilgi",
+  "description": "Yakında otopark olduğunu bildirir. Levha sağ yöndeki tesisi gösterir.",
+  "ruleTip": "Aracını otoparka park et. Tesis sağ tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-07-sag",
+  "name": "Restoran — Sağ yön",
+  "group": "Bilgi",
+  "description": "Yakında yemek yeme yeri olduğunu bildirir. Levha sağ yöndeki tesisi gösterir.",
+  "ruleTip": "Mola için buraya girebilirsin. Tesis sağ tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-11-sag",
+  "name": "Karavan Parkı — Sağ yön",
+  "group": "Bilgi",
+  "description": "Yakında karavan park alanı olduğunu bildirir. Levha sağ yöndeki tesisi gösterir.",
+  "ruleTip": "Karavanını bu alana park et. Tesis sağ tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-15-sag",
+  "name": "Polis — Sağ yön",
+  "group": "Bilgi",
+  "description": "Yakında polis merkezi olduğunu bildirir. Levha sağ yöndeki tesisi gösterir.",
+  "ruleTip": "Yardım için polise başvur. Tesis sağ tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-19-sag",
+  "name": "Tren Garı — Sağ yön",
+  "group": "Bilgi",
+  "description": "Yakında tren garı olduğunu bildirir. Levha sağ yöndeki tesisi gösterir.",
+  "ruleTip": "Tren garına bu yönden gidilir. Tesis sağ tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-23-sag",
+  "name": "Tarihi Yapı — Sağ yön",
+  "group": "Bilgi",
+  "description": "Yakında tarihi bir yapı olduğunu bildirir. Levha sağ yöndeki tesisi gösterir.",
+  "ruleTip": "Tarihi yapıyı ziyaret edebilirsin. Tesis sağ tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-27-sag",
+  "name": "Dinlenme Tesisi — Sağ yön",
+  "group": "Bilgi",
+  "description": "Yakında dinlenme tesisi olduğunu bildirir. Levha sağ yöndeki tesisi gösterir.",
+  "ruleTip": "Yorgunluğunu burada atabilirsin. Tesis sağ tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-31-sag",
+  "name": "Yerleşim Yeri — Sağ yön",
+  "group": "Bilgi",
+  "description": "Yerleşim yeri başlangıcını bildirir. Levha sağ yöndeki tesisi gösterir.",
+  "ruleTip": "Yerleşim yeri hız sınırına uy. Tesis sağ tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-35-sag",
+  "name": "Otopark Girişi — Sağ yön",
+  "group": "Bilgi",
+  "description": "Otopark girişinin bulunduğu yeri bildirir. Levha sağ yöndeki tesisi gösterir.",
+  "ruleTip": "Girişi kapatacak şekilde durma. Tesis sağ tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-03-sol",
+  "name": "Otopark — Sol yön",
+  "group": "Bilgi",
+  "description": "Yakında otopark olduğunu bildirir. Levha sol yöndeki tesisi gösterir.",
+  "ruleTip": "Aracını otoparka park et. Tesis sol tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-07-sol",
+  "name": "Restoran — Sol yön",
+  "group": "Bilgi",
+  "description": "Yakında yemek yeme yeri olduğunu bildirir. Levha sol yöndeki tesisi gösterir.",
+  "ruleTip": "Mola için buraya girebilirsin. Tesis sol tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-11-sol",
+  "name": "Karavan Parkı — Sol yön",
+  "group": "Bilgi",
+  "description": "Yakında karavan park alanı olduğunu bildirir. Levha sol yöndeki tesisi gösterir.",
+  "ruleTip": "Karavanını bu alana park et. Tesis sol tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-15-sol",
+  "name": "Polis — Sol yön",
+  "group": "Bilgi",
+  "description": "Yakında polis merkezi olduğunu bildirir. Levha sol yöndeki tesisi gösterir.",
+  "ruleTip": "Yardım için polise başvur. Tesis sol tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-19-sol",
+  "name": "Tren Garı — Sol yön",
+  "group": "Bilgi",
+  "description": "Yakında tren garı olduğunu bildirir. Levha sol yöndeki tesisi gösterir.",
+  "ruleTip": "Tren garına bu yönden gidilir. Tesis sol tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-23-sol",
+  "name": "Tarihi Yapı — Sol yön",
+  "group": "Bilgi",
+  "description": "Yakında tarihi bir yapı olduğunu bildirir. Levha sol yöndeki tesisi gösterir.",
+  "ruleTip": "Tarihi yapıyı ziyaret edebilirsin. Tesis sol tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-27-sol",
+  "name": "Dinlenme Tesisi — Sol yön",
+  "group": "Bilgi",
+  "description": "Yakında dinlenme tesisi olduğunu bildirir. Levha sol yöndeki tesisi gösterir.",
+  "ruleTip": "Yorgunluğunu burada atabilirsin. Tesis sol tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-31-sol",
+  "name": "Yerleşim Yeri — Sol yön",
+  "group": "Bilgi",
+  "description": "Yerleşim yeri başlangıcını bildirir. Levha sol yöndeki tesisi gösterir.",
+  "ruleTip": "Yerleşim yeri hız sınırına uy. Tesis sol tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-35-sol",
+  "name": "Otopark Girişi — Sol yön",
+  "group": "Bilgi",
+  "description": "Otopark girişinin bulunduğu yeri bildirir. Levha sol yöndeki tesisi gösterir.",
+  "ruleTip": "Girişi kapatacak şekilde durma. Tesis sol tarafta.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-03-duz",
+  "name": "Otopark — Düz ileri",
+  "group": "Bilgi",
+  "description": "Yakında otopark olduğunu bildirir. Levha ilerideki tesisi gösterir.",
+  "ruleTip": "Aracını otoparka park et. Tesis ileride.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-07-duz",
+  "name": "Restoran — Düz ileri",
+  "group": "Bilgi",
+  "description": "Yakında yemek yeme yeri olduğunu bildirir. Levha ilerideki tesisi gösterir.",
+  "ruleTip": "Mola için buraya girebilirsin. Tesis ileride.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-11-duz",
+  "name": "Karavan Parkı — Düz ileri",
+  "group": "Bilgi",
+  "description": "Yakında karavan park alanı olduğunu bildirir. Levha ilerideki tesisi gösterir.",
+  "ruleTip": "Karavanını bu alana park et. Tesis ileride.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-15-duz",
+  "name": "Polis — Düz ileri",
+  "group": "Bilgi",
+  "description": "Yakında polis merkezi olduğunu bildirir. Levha ilerideki tesisi gösterir.",
+  "ruleTip": "Yardım için polise başvur. Tesis ileride.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-19-duz",
+  "name": "Tren Garı — Düz ileri",
+  "group": "Bilgi",
+  "description": "Yakında tren garı olduğunu bildirir. Levha ilerideki tesisi gösterir.",
+  "ruleTip": "Tren garına bu yönden gidilir. Tesis ileride.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-23-duz",
+  "name": "Tarihi Yapı — Düz ileri",
+  "group": "Bilgi",
+  "description": "Yakında tarihi bir yapı olduğunu bildirir. Levha ilerideki tesisi gösterir.",
+  "ruleTip": "Tarihi yapıyı ziyaret edebilirsin. Tesis ileride.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-27-duz",
+  "name": "Dinlenme Tesisi — Düz ileri",
+  "group": "Bilgi",
+  "description": "Yakında dinlenme tesisi olduğunu bildirir. Levha ilerideki tesisi gösterir.",
+  "ruleTip": "Yorgunluğunu burada atabilirsin. Tesis ileride.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-31-duz",
+  "name": "Yerleşim Yeri — Düz ileri",
+  "group": "Bilgi",
+  "description": "Yerleşim yeri başlangıcını bildirir. Levha ilerideki tesisi gösterir.",
+  "ruleTip": "Yerleşim yeri hız sınırına uy. Tesis ileride.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-35-duz",
+  "name": "Otopark Girişi — Düz ileri",
+  "group": "Bilgi",
+  "description": "Otopark girişinin bulunduğu yeri bildirir. Levha ilerideki tesisi gösterir.",
+  "ruleTip": "Girişi kapatacak şekilde durma. Tesis ileride.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-03-500",
+  "name": "Otopark — 500 m ileride",
+  "group": "Bilgi",
+  "description": "Yakında otopark olduğunu bildirir. Tesis 500 m ileridedir.",
+  "ruleTip": "Aracını otoparka park et. Tesise 500 m kaldı.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-07-500",
+  "name": "Restoran — 500 m ileride",
+  "group": "Bilgi",
+  "description": "Yakında yemek yeme yeri olduğunu bildirir. Tesis 500 m ileridedir.",
+  "ruleTip": "Mola için buraya girebilirsin. Tesise 500 m kaldı.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-11-500",
+  "name": "Karavan Parkı — 500 m ileride",
+  "group": "Bilgi",
+  "description": "Yakında karavan park alanı olduğunu bildirir. Tesis 500 m ileridedir.",
+  "ruleTip": "Karavanını bu alana park et. Tesise 500 m kaldı.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "B-15-500",
+  "name": "Polis — 500 m ileride",
+  "group": "Bilgi",
+  "description": "Yakında polis merkezi olduğunu bildirir. Tesis 500 m ileridedir.",
+  "ruleTip": "Yardım için polise başvur. Tesise 500 m kaldı.",
+  "imageUrl": "assets/signs/bilgi.svg"
+ },
+ {
+  "code": "P-02-1s",
+  "name": "Kapalı Otopark — 1 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Yakında kapalı otopark olduğunu bildirir. Park süresi en fazla 1 saattir.",
+  "ruleTip": "Aracını kapalı otoparka park edebilirsin. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-06-1s",
+  "name": "Kamyon Park Yeri — 1 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu yerin kamyonlara ayrıldığını bildirir. Park süresi en fazla 1 saattir.",
+  "ruleTip": "Kamyon dışındaki araçları buraya park etme. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-10-1s",
+  "name": "Vale Park Yeri — 1 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu alanda aracın görevliye teslim edilebileceğini bildirir. Park süresi en fazla 1 saattir.",
+  "ruleTip": "Aracını görevliye teslim et. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-14-1s",
+  "name": "Otogar Park Alanı — 1 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Otogar çevresindeki park alanını bildirir. Park süresi en fazla 1 saattir.",
+  "ruleTip": "Otogara gelen araçlar için ayrılmıştır. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-18-1s",
+  "name": "Römork Park Yeri — 1 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Römorklar için ayrılmış park alanını bildirir. Park süresi en fazla 1 saattir.",
+  "ruleTip": "Römorkunu bu alana bırak. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-22-1s",
+  "name": "Alternatif Park Yönlendirmesi — 1 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Yakındaki alternatif park alanına yönlendirir. Park süresi en fazla 1 saattir.",
+  "ruleTip": "Alternatif park alanını kullan. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-04-2s",
+  "name": "Engelli Park Yeri — 2 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu yerin engelli araçlarına ayrıldığını bildirir. Park süresi en fazla 2 saattir.",
+  "ruleTip": "İzin belgen yoksa buraya park etme. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-08-2s",
+  "name": "Motosiklet Park Yeri — 2 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu yerin motosikletlere ayrıldığını bildirir. Park süresi en fazla 2 saattir.",
+  "ruleTip": "Motosikletini buraya park et. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-12-2s",
+  "name": "Kısa Süreli Park — 2 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu alanın kısa süreli park için olduğunu bildirir. Park süresi en fazla 2 saattir.",
+  "ruleTip": "Kısa süreli park için bu alanı kullan. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-16-2s",
+  "name": "Plaj Park Alanı — 2 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Plaj yakınındaki park alanını bildirir. Park süresi en fazla 2 saattir.",
+  "ruleTip": "Plaj girişini kapatacak şekilde park etme. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-20-2s",
+  "name": "Ücretli Park Yeri — 2 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu park alanının ücretli olduğunu bildirir. Park süresi en fazla 2 saattir.",
+  "ruleTip": "Park ücretini ödemeden ayrılma. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-02-3s",
+  "name": "Kapalı Otopark — 3 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Yakında kapalı otopark olduğunu bildirir. Park süresi en fazla 3 saattir.",
+  "ruleTip": "Aracını kapalı otoparka park edebilirsin. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-06-3s",
+  "name": "Kamyon Park Yeri — 3 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu yerin kamyonlara ayrıldığını bildirir. Park süresi en fazla 3 saattir.",
+  "ruleTip": "Kamyon dışındaki araçları buraya park etme. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-10-3s",
+  "name": "Vale Park Yeri — 3 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu alanda aracın görevliye teslim edilebileceğini bildirir. Park süresi en fazla 3 saattir.",
+  "ruleTip": "Aracını görevliye teslim et. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-14-3s",
+  "name": "Otogar Park Alanı — 3 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Otogar çevresindeki park alanını bildirir. Park süresi en fazla 3 saattir.",
+  "ruleTip": "Otogara gelen araçlar için ayrılmıştır. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-18-3s",
+  "name": "Römork Park Yeri — 3 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Römorklar için ayrılmış park alanını bildirir. Park süresi en fazla 3 saattir.",
+  "ruleTip": "Römorkunu bu alana bırak. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-22-3s",
+  "name": "Alternatif Park Yönlendirmesi — 3 saat",
+  "group": "Duraklama ve Park Etme",
+  "description": "Yakındaki alternatif park alanına yönlendirir. Park süresi en fazla 3 saattir.",
+  "ruleTip": "Alternatif park alanını kullan. Süreyi aşma.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-04-g",
+  "name": "Engelli Park Yeri — 08.00-18.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu yerin engelli araçlarına ayrıldığını bildirir. Park yalnızca gündüz saatlerinde yapılabilir.",
+  "ruleTip": "İzin belgen yoksa buraya park etme. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-08-g",
+  "name": "Motosiklet Park Yeri — 08.00-18.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu yerin motosikletlere ayrıldığını bildirir. Park yalnızca gündüz saatlerinde yapılabilir.",
+  "ruleTip": "Motosikletini buraya park et. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-12-g",
+  "name": "Kısa Süreli Park — 08.00-18.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu alanın kısa süreli park için olduğunu bildirir. Park yalnızca gündüz saatlerinde yapılabilir.",
+  "ruleTip": "Kısa süreli park için bu alanı kullan. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-16-g",
+  "name": "Plaj Park Alanı — 08.00-18.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Plaj yakınındaki park alanını bildirir. Park yalnızca gündüz saatlerinde yapılabilir.",
+  "ruleTip": "Plaj girişini kapatacak şekilde park etme. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-20-g",
+  "name": "Ücretli Park Yeri — 08.00-18.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu park alanının ücretli olduğunu bildirir. Park yalnızca gündüz saatlerinde yapılabilir.",
+  "ruleTip": "Park ücretini ödemeden ayrılma. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-02-n",
+  "name": "Kapalı Otopark — 18.00-08.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Yakında kapalı otopark olduğunu bildirir. Park yalnızca gece saatlerinde yapılabilir.",
+  "ruleTip": "Aracını kapalı otoparka park edebilirsin. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-06-n",
+  "name": "Kamyon Park Yeri — 18.00-08.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu yerin kamyonlara ayrıldığını bildirir. Park yalnızca gece saatlerinde yapılabilir.",
+  "ruleTip": "Kamyon dışındaki araçları buraya park etme. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-10-n",
+  "name": "Vale Park Yeri — 18.00-08.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu alanda aracın görevliye teslim edilebileceğini bildirir. Park yalnızca gece saatlerinde yapılabilir.",
+  "ruleTip": "Aracını görevliye teslim et. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-14-n",
+  "name": "Otogar Park Alanı — 18.00-08.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Otogar çevresindeki park alanını bildirir. Park yalnızca gece saatlerinde yapılabilir.",
+  "ruleTip": "Otogara gelen araçlar için ayrılmıştır. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-18-n",
+  "name": "Römork Park Yeri — 18.00-08.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Römorklar için ayrılmış park alanını bildirir. Park yalnızca gece saatlerinde yapılabilir.",
+  "ruleTip": "Römorkunu bu alana bırak. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-22-n",
+  "name": "Alternatif Park Yönlendirmesi — 18.00-08.00",
+  "group": "Duraklama ve Park Etme",
+  "description": "Yakındaki alternatif park alanına yönlendirir. Park yalnızca gece saatlerinde yapılabilir.",
+  "ruleTip": "Alternatif park alanını kullan. Belirtilen saatler dışında park etme.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-04-hs",
+  "name": "Engelli Park Yeri — Hafta sonu",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu yerin engelli araçlarına ayrıldığını bildirir. Park kuralı hafta sonu farklı uygulanır.",
+  "ruleTip": "İzin belgen yoksa buraya park etme. Hafta sonu levhaya dikkat et.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-08-hs",
+  "name": "Motosiklet Park Yeri — Hafta sonu",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu yerin motosikletlere ayrıldığını bildirir. Park kuralı hafta sonu farklı uygulanır.",
+  "ruleTip": "Motosikletini buraya park et. Hafta sonu levhaya dikkat et.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "P-12-hs",
+  "name": "Kısa Süreli Park — Hafta sonu",
+  "group": "Duraklama ve Park Etme",
+  "description": "Bu alanın kısa süreli park için olduğunu bildirir. Park kuralı hafta sonu farklı uygulanır.",
+  "ruleTip": "Kısa süreli park için bu alanı kullan. Hafta sonu levhaya dikkat et.",
+  "imageUrl": "assets/signs/park.svg"
+ },
+ {
+  "code": "O-01-1k",
+  "name": "Otoyol Başlangıcı — 1 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyolun başladığını ve otoyol kurallarının geçerli olduğunu bildirir. Otoyol tesisi 1 km ileridedir.",
+  "ruleTip": "Otoyol kurallarına uy. 1 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-05-1k",
+  "name": "Kavşak Numarası — 1 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki kavşağın numarasını bildirir. Otoyol tesisi 1 km ileridedir.",
+  "ruleTip": "Çıkacağın kavşak numarasını takip et. 1 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-09-1k",
+  "name": "Gişe (Ücret) — 1 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yakında ücretli gişe olduğunu bildirir. Otoyol tesisi 1 km ileridedir.",
+  "ruleTip": "Gişede uygun şeridi seç. 1 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-13-1k",
+  "name": "Köprü Adı — 1 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki köprünün adını bildirir. Otoyol tesisi 1 km ileridedir.",
+  "ruleTip": "Köprüde hız sınırına uy. 1 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-17-1k",
+  "name": "Otoyol O-4 — 1 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yolun O-4 otoyolu olduğunu bildirir. Otoyol tesisi 1 km ileridedir.",
+  "ruleTip": "Otoyol kurallarına uy. 1 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-21-1k",
+  "name": "Şehir Merkezi Mesafesi — 1 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Şehir merkezine kalan mesafeyi bildirir. Otoyol tesisi 1 km ileridedir.",
+  "ruleTip": "Kalan mesafeyi tahmin etmek için levhaya bak. 1 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-01-2k",
+  "name": "Otoyol Başlangıcı — 2 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyolun başladığını ve otoyol kurallarının geçerli olduğunu bildirir. Otoyol tesisi 2 km ileridedir.",
+  "ruleTip": "Otoyol kurallarına uy. 2 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-05-2k",
+  "name": "Kavşak Numarası — 2 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki kavşağın numarasını bildirir. Otoyol tesisi 2 km ileridedir.",
+  "ruleTip": "Çıkacağın kavşak numarasını takip et. 2 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-09-2k",
+  "name": "Gişe (Ücret) — 2 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yakında ücretli gişe olduğunu bildirir. Otoyol tesisi 2 km ileridedir.",
+  "ruleTip": "Gişede uygun şeridi seç. 2 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-13-2k",
+  "name": "Köprü Adı — 2 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki köprünün adını bildirir. Otoyol tesisi 2 km ileridedir.",
+  "ruleTip": "Köprüde hız sınırına uy. 2 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-17-2k",
+  "name": "Otoyol O-4 — 2 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yolun O-4 otoyolu olduğunu bildirir. Otoyol tesisi 2 km ileridedir.",
+  "ruleTip": "Otoyol kurallarına uy. 2 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-21-2k",
+  "name": "Şehir Merkezi Mesafesi — 2 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Şehir merkezine kalan mesafeyi bildirir. Otoyol tesisi 2 km ileridedir.",
+  "ruleTip": "Kalan mesafeyi tahmin etmek için levhaya bak. 2 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-01-5k",
+  "name": "Otoyol Başlangıcı — 5 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyolun başladığını ve otoyol kurallarının geçerli olduğunu bildirir. Otoyol tesisi 5 km ileridedir.",
+  "ruleTip": "Otoyol kurallarına uy. 5 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-05-5k",
+  "name": "Kavşak Numarası — 5 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki kavşağın numarasını bildirir. Otoyol tesisi 5 km ileridedir.",
+  "ruleTip": "Çıkacağın kavşak numarasını takip et. 5 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-09-5k",
+  "name": "Gişe (Ücret) — 5 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yakında ücretli gişe olduğunu bildirir. Otoyol tesisi 5 km ileridedir.",
+  "ruleTip": "Gişede uygun şeridi seç. 5 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-13-5k",
+  "name": "Köprü Adı — 5 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki köprünün adını bildirir. Otoyol tesisi 5 km ileridedir.",
+  "ruleTip": "Köprüde hız sınırına uy. 5 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-17-5k",
+  "name": "Otoyol O-4 — 5 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yolun O-4 otoyolu olduğunu bildirir. Otoyol tesisi 5 km ileridedir.",
+  "ruleTip": "Otoyol kurallarına uy. 5 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-21-5k",
+  "name": "Şehir Merkezi Mesafesi — 5 km",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Şehir merkezine kalan mesafeyi bildirir. Otoyol tesisi 5 km ileridedir.",
+  "ruleTip": "Kalan mesafeyi tahmin etmek için levhaya bak. 5 km sonra tesise ulaşacaksın.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-01-s",
+  "name": "Otoyol Başlangıcı — Sağ şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyolun başladığını ve otoyol kurallarının geçerli olduğunu bildirir. Yön sağ şeritten dönülür.",
+  "ruleTip": "Otoyol kurallarına uy. Sağ şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-05-s",
+  "name": "Kavşak Numarası — Sağ şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki kavşağın numarasını bildirir. Yön sağ şeritten dönülür.",
+  "ruleTip": "Çıkacağın kavşak numarasını takip et. Sağ şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-09-s",
+  "name": "Gişe (Ücret) — Sağ şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yakında ücretli gişe olduğunu bildirir. Yön sağ şeritten dönülür.",
+  "ruleTip": "Gişede uygun şeridi seç. Sağ şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-13-s",
+  "name": "Köprü Adı — Sağ şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki köprünün adını bildirir. Yön sağ şeritten dönülür.",
+  "ruleTip": "Köprüde hız sınırına uy. Sağ şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-17-s",
+  "name": "Otoyol O-4 — Sağ şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yolun O-4 otoyolu olduğunu bildirir. Yön sağ şeritten dönülür.",
+  "ruleTip": "Otoyol kurallarına uy. Sağ şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-21-s",
+  "name": "Şehir Merkezi Mesafesi — Sağ şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Şehir merkezine kalan mesafeyi bildirir. Yön sağ şeritten dönülür.",
+  "ruleTip": "Kalan mesafeyi tahmin etmek için levhaya bak. Sağ şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-01-l",
+  "name": "Otoyol Başlangıcı — Sol şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyolun başladığını ve otoyol kurallarının geçerli olduğunu bildirir. Yön sol şeritten dönülür.",
+  "ruleTip": "Otoyol kurallarına uy. Sol şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-05-l",
+  "name": "Kavşak Numarası — Sol şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki kavşağın numarasını bildirir. Yön sol şeritten dönülür.",
+  "ruleTip": "Çıkacağın kavşak numarasını takip et. Sol şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-09-l",
+  "name": "Gişe (Ücret) — Sol şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yakında ücretli gişe olduğunu bildirir. Yön sol şeritten dönülür.",
+  "ruleTip": "Gişede uygun şeridi seç. Sol şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-13-l",
+  "name": "Köprü Adı — Sol şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki köprünün adını bildirir. Yön sol şeritten dönülür.",
+  "ruleTip": "Köprüde hız sınırına uy. Sol şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-17-l",
+  "name": "Otoyol O-4 — Sol şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Yolun O-4 otoyolu olduğunu bildirir. Yön sol şeritten dönülür.",
+  "ruleTip": "Otoyol kurallarına uy. Sol şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-21-l",
+  "name": "Şehir Merkezi Mesafesi — Sol şerit",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Şehir merkezine kalan mesafeyi bildirir. Yön sol şeritten dönülür.",
+  "ruleTip": "Kalan mesafeyi tahmin etmek için levhaya bak. Sol şeride zamanında gir.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-01-500",
+  "name": "Otoyol Başlangıcı — Çıkış 500 m",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyolun başladığını ve otoyol kurallarının geçerli olduğunu bildirir. Çıkışa 500 m kalmıştır.",
+  "ruleTip": "Otoyol kurallarına uy. Çıkışa hazırlan.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "O-05-500",
+  "name": "Kavşak Numarası — Çıkış 500 m",
+  "group": "Otoyol/Yönlendirme",
+  "description": "Otoyoldaki kavşağın numarasını bildirir. Çıkışa 500 m kalmıştır.",
+  "ruleTip": "Çıkacağın kavşak numarasını takip et. Çıkışa hazırlan.",
+  "imageUrl": "assets/signs/otoyol.svg"
+ },
+ {
+  "code": "Y-04-k",
+  "name": "Kesik Sarı Çizgi — Kuru havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Karşı yönle ayrımı belirtir; güvenliyse karşı şeride geçilebilir. İşaretleme kuru hava koşullarında geçerlidir.",
+  "ruleTip": "Geçişten önce görüşü kontrol et. Kuru havada bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-08-k",
+  "name": "Kavşak İçi Sarı Izgara — Kuru havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Kavşağın dolu olduğunu gösterir; ızgara üzerinde durulmaz. İşaretleme kuru hava koşullarında geçerlidir.",
+  "ruleTip": "Kavşak boşalmadan ızgaraya girme. Kuru havada bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-12-k",
+  "name": "Yön Oku (Sola Dön) — Kuru havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Şeridin sola dönüş için ayrıldığını gösterir. İşaretleme kuru hava koşullarında geçerlidir.",
+  "ruleTip": "Sola dönüş için bu şeride erken gir. Kuru havada bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-16-k",
+  "name": "Emniyet Şeridi Çizgisi — Kuru havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Emniyet şeridini normal şeritten ayırır. İşaretleme kuru hava koşullarında geçerlidir.",
+  "ruleTip": "Zorunlu hâller dışında emniyet şeridini kullanma. Kuru havada bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-20-k",
+  "name": "Bisikletli Geçit İşareti — Kuru havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Bisikletlilerin yol geçişini gösterir. İşaretleme kuru hava koşullarında geçerlidir.",
+  "ruleTip": "Bisikletlilere yol ver. Kuru havada bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-02-y",
+  "name": "Kesik Beyaz Şerit Çizgisi — Yağışlı havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Aynı yöndeki şeritleri ayırır; güvenliyse şerit değiştirilebilir. İşaretleme yağışlı hava koşullarında daha da önemlidir.",
+  "ruleTip": "Şerit değiştirmeden önce sinyal ver. Yağışta işaretlemeyi daha dikkatli takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-06-y",
+  "name": "Yaya Geçidi Çizgileri — Yağışlı havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Yaya geçidinin sınırlarını gösterir. İşaretleme yağışlı hava koşullarında daha da önemlidir.",
+  "ruleTip": "Yaya geçidi üzerinde durma ve park etme. Yağışta işaretlemeyi daha dikkatli takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-10-y",
+  "name": "Otobüs Durağı Yer İşareti — Yağışlı havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Otobüs durağına ayrılan alanı gösterir. İşaretleme yağışlı hava koşullarında daha da önemlidir.",
+  "ruleTip": "Durak alanına araçla girme. Yağışta işaretlemeyi daha dikkatli takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-14-y",
+  "name": "Yavaşla Yazısı — Yağışlı havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Sürücüyü yavaşlaması için yazıyla uyarır. İşaretleme yağışlı hava koşullarında daha da önemlidir.",
+  "ruleTip": "Yazıyı gördüğünde hızını düşür. Yağışta işaretlemeyi daha dikkatli takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-18-y",
+  "name": "Park Yeri Çizgileri (Dik) — Yağışlı havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Dik park alanlarını gösterir. İşaretleme yağışlı hava koşullarında daha da önemlidir.",
+  "ruleTip": "Aracını çizgilerin içine park et. Yağışta işaretlemeyi daha dikkatli takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-22-y",
+  "name": "Kenar Çizgisi (Devamlı Beyaz) — Yağışlı havada",
+  "group": "Yatay İşaretlemeler",
+  "description": "Yolun sağ kenarını gösterir. İşaretleme yağışlı hava koşullarında daha da önemlidir.",
+  "ruleTip": "Yol dışına çıkmamak için kenar çizgisini takip et. Yağışta işaretlemeyi daha dikkatli takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-04-g",
+  "name": "Kesik Sarı Çizgi — Gece",
+  "group": "Yatay İşaretlemeler",
+  "description": "Karşı yönle ayrımı belirtir; güvenliyse karşı şeride geçilebilir. İşaretleme gece görüşünde özellikle önemlidir.",
+  "ruleTip": "Geçişten önce görüşü kontrol et. Gece far ışığında işaretlemeyi takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-08-g",
+  "name": "Kavşak İçi Sarı Izgara — Gece",
+  "group": "Yatay İşaretlemeler",
+  "description": "Kavşağın dolu olduğunu gösterir; ızgara üzerinde durulmaz. İşaretleme gece görüşünde özellikle önemlidir.",
+  "ruleTip": "Kavşak boşalmadan ızgaraya girme. Gece far ışığında işaretlemeyi takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-12-g",
+  "name": "Yön Oku (Sola Dön) — Gece",
+  "group": "Yatay İşaretlemeler",
+  "description": "Şeridin sola dönüş için ayrıldığını gösterir. İşaretleme gece görüşünde özellikle önemlidir.",
+  "ruleTip": "Sola dönüş için bu şeride erken gir. Gece far ışığında işaretlemeyi takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-16-g",
+  "name": "Emniyet Şeridi Çizgisi — Gece",
+  "group": "Yatay İşaretlemeler",
+  "description": "Emniyet şeridini normal şeritten ayırır. İşaretleme gece görüşünde özellikle önemlidir.",
+  "ruleTip": "Zorunlu hâller dışında emniyet şeridini kullanma. Gece far ışığında işaretlemeyi takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-20-g",
+  "name": "Bisikletli Geçit İşareti — Gece",
+  "group": "Yatay İşaretlemeler",
+  "description": "Bisikletlilerin yol geçişini gösterir. İşaretleme gece görüşünde özellikle önemlidir.",
+  "ruleTip": "Bisikletlilere yol ver. Gece far ışığında işaretlemeyi takip et.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-02-d",
+  "name": "Kesik Beyaz Şerit Çizgisi — Gündüz",
+  "group": "Yatay İşaretlemeler",
+  "description": "Aynı yöndeki şeritleri ayırır; güvenliyse şerit değiştirilebilir. İşaretleme gündüz koşullarında geçerlidir.",
+  "ruleTip": "Şerit değiştirmeden önce sinyal ver. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-06-d",
+  "name": "Yaya Geçidi Çizgileri — Gündüz",
+  "group": "Yatay İşaretlemeler",
+  "description": "Yaya geçidinin sınırlarını gösterir. İşaretleme gündüz koşullarında geçerlidir.",
+  "ruleTip": "Yaya geçidi üzerinde durma ve park etme. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-10-d",
+  "name": "Otobüs Durağı Yer İşareti — Gündüz",
+  "group": "Yatay İşaretlemeler",
+  "description": "Otobüs durağına ayrılan alanı gösterir. İşaretleme gündüz koşullarında geçerlidir.",
+  "ruleTip": "Durak alanına araçla girme. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-14-d",
+  "name": "Yavaşla Yazısı — Gündüz",
+  "group": "Yatay İşaretlemeler",
+  "description": "Sürücüyü yavaşlaması için yazıyla uyarır. İşaretleme gündüz koşullarında geçerlidir.",
+  "ruleTip": "Yazıyı gördüğünde hızını düşür. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-18-d",
+  "name": "Park Yeri Çizgileri (Dik) — Gündüz",
+  "group": "Yatay İşaretlemeler",
+  "description": "Dik park alanlarını gösterir. İşaretleme gündüz koşullarında geçerlidir.",
+  "ruleTip": "Aracını çizgilerin içine park et. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-22-d",
+  "name": "Kenar Çizgisi (Devamlı Beyaz) — Gündüz",
+  "group": "Yatay İşaretlemeler",
+  "description": "Yolun sağ kenarını gösterir. İşaretleme gündüz koşullarında geçerlidir.",
+  "ruleTip": "Yol dışına çıkmamak için kenar çizgisini takip et. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-04-si",
+  "name": "Kesik Sarı Çizgi — Şehir içi",
+  "group": "Yatay İşaretlemeler",
+  "description": "Karşı yönle ayrımı belirtir; güvenliyse karşı şeride geçilebilir. İşaretleme şehir içi yollarda uygulanır.",
+  "ruleTip": "Geçişten önce görüşü kontrol et. Şehir içinde bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-08-si",
+  "name": "Kavşak İçi Sarı Izgara — Şehir içi",
+  "group": "Yatay İşaretlemeler",
+  "description": "Kavşağın dolu olduğunu gösterir; ızgara üzerinde durulmaz. İşaretleme şehir içi yollarda uygulanır.",
+  "ruleTip": "Kavşak boşalmadan ızgaraya girme. Şehir içinde bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-12-si",
+  "name": "Yön Oku (Sola Dön) — Şehir içi",
+  "group": "Yatay İşaretlemeler",
+  "description": "Şeridin sola dönüş için ayrıldığını gösterir. İşaretleme şehir içi yollarda uygulanır.",
+  "ruleTip": "Sola dönüş için bu şeride erken gir. Şehir içinde bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-16-si",
+  "name": "Emniyet Şeridi Çizgisi — Şehir içi",
+  "group": "Yatay İşaretlemeler",
+  "description": "Emniyet şeridini normal şeritten ayırır. İşaretleme şehir içi yollarda uygulanır.",
+  "ruleTip": "Zorunlu hâller dışında emniyet şeridini kullanma. Şehir içinde bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-20-si",
+  "name": "Bisikletli Geçit İşareti — Şehir içi",
+  "group": "Yatay İşaretlemeler",
+  "description": "Bisikletlilerin yol geçişini gösterir. İşaretleme şehir içi yollarda uygulanır.",
+  "ruleTip": "Bisikletlilere yol ver. Şehir içinde bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-02-sa",
+  "name": "Kesik Beyaz Şerit Çizgisi — Şehirler arası",
+  "group": "Yatay İşaretlemeler",
+  "description": "Aynı yöndeki şeritleri ayırır; güvenliyse şerit değiştirilebilir. İşaretleme şehirler arası yollarda uygulanır.",
+  "ruleTip": "Şerit değiştirmeden önce sinyal ver. Şehirler arası yolda bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-06-sa",
+  "name": "Yaya Geçidi Çizgileri — Şehirler arası",
+  "group": "Yatay İşaretlemeler",
+  "description": "Yaya geçidinin sınırlarını gösterir. İşaretleme şehirler arası yollarda uygulanır.",
+  "ruleTip": "Yaya geçidi üzerinde durma ve park etme. Şehirler arası yolda bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-10-sa",
+  "name": "Otobüs Durağı Yer İşareti — Şehirler arası",
+  "group": "Yatay İşaretlemeler",
+  "description": "Otobüs durağına ayrılan alanı gösterir. İşaretleme şehirler arası yollarda uygulanır.",
+  "ruleTip": "Durak alanına araçla girme. Şehirler arası yolda bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "Y-14-sa",
+  "name": "Yavaşla Yazısı — Şehirler arası",
+  "group": "Yatay İşaretlemeler",
+  "description": "Sürücüyü yavaşlaması için yazıyla uyarır. İşaretleme şehirler arası yollarda uygulanır.",
+  "ruleTip": "Yazıyı gördüğünde hızını düşür. Şehirler arası yolda bu işarete uy.",
+  "imageUrl": "assets/signs/yatay-isaretleme.svg"
+ },
+ {
+  "code": "I-03-g",
+  "name": "Yeşil Işık — Gündüz",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Yolun açık olduğunu, geçilebileceğini bildirir. İşaret gündüz koşullarında geçerlidir.",
+  "ruleTip": "Kavşak doluysa girme. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-07-g",
+  "name": "Sarı Ok Işığı — Gündüz",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Ok yönünde geçişe hazırlanılması gerektiğini bildirir. İşaret gündüz koşullarında geçerlidir.",
+  "ruleTip": "Ok yönünde durmaya hazırlan. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-11-g",
+  "name": "Geri Sayım Sayacı — Gündüz",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Kırmızı veya yeşil ışığın kalan süresini gösterir. İşaret gündüz koşullarında geçerlidir.",
+  "ruleTip": "Süreye göre hazırlık yap. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-15-g",
+  "name": "Hemzemin Geçit Işığı — Gündüz",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Hemzemin geçitte durulması gerektiğini bildirir. İşaret gündüz koşullarında geçerlidir.",
+  "ruleTip": "Işık yanıyorsa dur ve bekle. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-19-g",
+  "name": "Okul Geçidi Görevlisi İşareti — Gündüz",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Okul geçidinde görevlinin durdurma işaretidir. İşaret gündüz koşullarında geçerlidir.",
+  "ruleTip": "Dur, öğrencilere yol ver. Gündüz bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-01-n",
+  "name": "Kırmızı Işık — Gece",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Sürücülerin durması gerektiğini bildirir. İşaret gece koşullarında geçerlidir.",
+  "ruleTip": "Dur, yeşili bekle. Gece bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-05-n",
+  "name": "Yanıp Sönen Kırmızı Işık — Gece",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Durup yol verilmesi gerektiğini bildirir. İşaret gece koşullarında geçerlidir.",
+  "ruleTip": "Dur, yol ver, öyle geç. Gece bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-09-n",
+  "name": "Yaya Kırmızı Işığı — Gece",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Yayaların geçmemesi gerektiğini bildirir. İşaret gece koşullarında geçerlidir.",
+  "ruleTip": "Yaya isen bekle. Gece bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-13-n",
+  "name": "Şerit Kontrol Işığı — Gece",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Şeridin kullanılabilir olup olmadığını gösterir. İşaret gece koşullarında geçerlidir.",
+  "ruleTip": "Kırmızı çarpı varsa o şeridi kullanma. Gece bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-17-n",
+  "name": "Trafik Görevlisi GEÇ İşareti — Gece",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Görevlinin koluyla geç işareti vermesidir. İşaret gece koşullarında geçerlidir.",
+  "ruleTip": "Görevlinin işaretine uy. Gece bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-21-n",
+  "name": "Yaya Geçidi Sesli Sinyali — Gece",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Yayalar için sesli uyarı veren sinyal düzenidir. İşaret gece koşullarında geçerlidir.",
+  "ruleTip": "Sesli sinyali takip et. Gece bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-03-y",
+  "name": "Yeşil Işık — Yağışta",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Yolun açık olduğunu, geçilebileceğini bildirir. İşaret yağışlı havada daha da dikkat ister.",
+  "ruleTip": "Kavşak doluysa girme. Yağışta bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-07-y",
+  "name": "Sarı Ok Işığı — Yağışta",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Ok yönünde geçişe hazırlanılması gerektiğini bildirir. İşaret yağışlı havada daha da dikkat ister.",
+  "ruleTip": "Ok yönünde durmaya hazırlan. Yağışta bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-11-y",
+  "name": "Geri Sayım Sayacı — Yağışta",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Kırmızı veya yeşil ışığın kalan süresini gösterir. İşaret yağışlı havada daha da dikkat ister.",
+  "ruleTip": "Süreye göre hazırlık yap. Yağışta bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-15-y",
+  "name": "Hemzemin Geçit Işığı — Yağışta",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Hemzemin geçitte durulması gerektiğini bildirir. İşaret yağışlı havada daha da dikkat ister.",
+  "ruleTip": "Işık yanıyorsa dur ve bekle. Yağışta bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-19-y",
+  "name": "Okul Geçidi Görevlisi İşareti — Yağışta",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Okul geçidinde görevlinin durdurma işaretidir. İşaret yağışlı havada daha da dikkat ister.",
+  "ruleTip": "Dur, öğrencilere yol ver. Yağışta bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-01-yt",
+  "name": "Kırmızı Işık — Yoğun trafikte",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Sürücülerin durması gerektiğini bildirir. İşaret yoğun trafikte özellikle önemlidir.",
+  "ruleTip": "Dur, yeşili bekle. Yoğun trafikte bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-05-yt",
+  "name": "Yanıp Sönen Kırmızı Işık — Yoğun trafikte",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Durup yol verilmesi gerektiğini bildirir. İşaret yoğun trafikte özellikle önemlidir.",
+  "ruleTip": "Dur, yol ver, öyle geç. Yoğun trafikte bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-09-yt",
+  "name": "Yaya Kırmızı Işığı — Yoğun trafikte",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Yayaların geçmemesi gerektiğini bildirir. İşaret yoğun trafikte özellikle önemlidir.",
+  "ruleTip": "Yaya isen bekle. Yoğun trafikte bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-13-yt",
+  "name": "Şerit Kontrol Işığı — Yoğun trafikte",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Şeridin kullanılabilir olup olmadığını gösterir. İşaret yoğun trafikte özellikle önemlidir.",
+  "ruleTip": "Kırmızı çarpı varsa o şeridi kullanma. Yoğun trafikte bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-17-yt",
+  "name": "Trafik Görevlisi GEÇ İşareti — Yoğun trafikte",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Görevlinin koluyla geç işareti vermesidir. İşaret yoğun trafikte özellikle önemlidir.",
+  "ruleTip": "Görevlinin işaretine uy. Yoğun trafikte bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-21-yt",
+  "name": "Yaya Geçidi Sesli Sinyali — Yoğun trafikte",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Yayalar için sesli uyarı veren sinyal düzenidir. İşaret yoğun trafikte özellikle önemlidir.",
+  "ruleTip": "Sesli sinyali takip et. Yoğun trafikte bu işarete uy.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-03-d",
+  "name": "Yeşil Işık — Düdük işaretiyle",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Yolun açık olduğunu, geçilebileceğini bildirir. İşaret görevlinin düdüğüyle birlikte uygulanır.",
+  "ruleTip": "Kavşak doluysa girme. Düdük sesini duyunca görevliye bak.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-07-d",
+  "name": "Sarı Ok Işığı — Düdük işaretiyle",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Ok yönünde geçişe hazırlanılması gerektiğini bildirir. İşaret görevlinin düdüğüyle birlikte uygulanır.",
+  "ruleTip": "Ok yönünde durmaya hazırlan. Düdük sesini duyunca görevliye bak.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-11-d",
+  "name": "Geri Sayım Sayacı — Düdük işaretiyle",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Kırmızı veya yeşil ışığın kalan süresini gösterir. İşaret görevlinin düdüğüyle birlikte uygulanır.",
+  "ruleTip": "Süreye göre hazırlık yap. Düdük sesini duyunca görevliye bak.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-15-d",
+  "name": "Hemzemin Geçit Işığı — Düdük işaretiyle",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Hemzemin geçitte durulması gerektiğini bildirir. İşaret görevlinin düdüğüyle birlikte uygulanır.",
+  "ruleTip": "Işık yanıyorsa dur ve bekle. Düdük sesini duyunca görevliye bak.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-19-d",
+  "name": "Okul Geçidi Görevlisi İşareti — Düdük işaretiyle",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Okul geçidinde görevlinin durdurma işaretidir. İşaret görevlinin düdüğüyle birlikte uygulanır.",
+  "ruleTip": "Dur, öğrencilere yol ver. Düdük sesini duyunca görevliye bak.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-01-gs",
+  "name": "Kırmızı Işık — Geri sayımlı",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Sürücülerin durması gerektiğini bildirir. İşaret geri sayım göstergesiyle birlikte çalışır.",
+  "ruleTip": "Dur, yeşili bekle. Kalan süreye göre karar ver.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-05-gs",
+  "name": "Yanıp Sönen Kırmızı Işık — Geri sayımlı",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Durup yol verilmesi gerektiğini bildirir. İşaret geri sayım göstergesiyle birlikte çalışır.",
+  "ruleTip": "Dur, yol ver, öyle geç. Kalan süreye göre karar ver.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-09-gs",
+  "name": "Yaya Kırmızı Işığı — Geri sayımlı",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Yayaların geçmemesi gerektiğini bildirir. İşaret geri sayım göstergesiyle birlikte çalışır.",
+  "ruleTip": "Yaya isen bekle. Kalan süreye göre karar ver.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "I-13-gs",
+  "name": "Şerit Kontrol Işığı — Geri sayımlı",
+  "group": "Işıklı/Zabıta İşaretleri",
+  "description": "Şeridin kullanılabilir olup olmadığını gösterir. İşaret geri sayım göstergesiyle birlikte çalışır.",
+  "ruleTip": "Kırmızı çarpı varsa o şeridi kullanma. Kalan süreye göre karar ver.",
+  "imageUrl": "assets/signs/isikli-zabita.svg"
+ },
+ {
+  "code": "E-02-50",
+  "name": "Süre Paneli — 50 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Kuralın hangi süre boyunca geçerli olduğunu belirtir. Panelde 50 m değeri yazılıdır.",
+  "ruleTip": "Süre bitinceye kadar kurala uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-06-50",
+  "name": "Dingil Sayısı Paneli — 50 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Kısıtlamanın dingil sayısına göre olduğunu belirtir. Panelde 50 m değeri yazılıdır.",
+  "ruleTip": "Aracının dingil sayısını kontrol et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-10-50",
+  "name": "Hız Paneli — 50 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın geçerli olduğu hız değerini belirtir. Panelde 50 m değeri yazılıdır.",
+  "ruleTip": "Paneldeki hız sınırına uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-14-50",
+  "name": "Özürlü Araç Paneli — 50 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın özürlü araçlar için geçerli olduğunu belirtir. Panelde 50 m değeri yazılıdır.",
+  "ruleTip": "Özürlü araç kartını göster. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-18-50",
+  "name": "Kış Koşulu Paneli — 50 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın kış aylarında geçerli olduğunu belirtir. Panelde 50 m değeri yazılıdır.",
+  "ruleTip": "Kış aylarında kurala uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-22-50",
+  "name": "Yön Belirtme Paneli — 50 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın hangi yön veya şerit için geçerli olduğunu belirtir. Panelde 50 m değeri yazılıdır.",
+  "ruleTip": "Belirtilen yöne dikkat et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-04-100",
+  "name": "Yön Oku Paneli — 100 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın hangi yön için geçerli olduğunu belirtir. Panelde 100 m değeri yazılıdır.",
+  "ruleTip": "Ok yönüne dikkat et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-08-100",
+  "name": "Yükseklik Paneli — 100 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Araç yüksekliği sınırını belirtir. Panelde 100 m değeri yazılıdır.",
+  "ruleTip": "Aracının yüksekliğini kontrol et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-12-100",
+  "name": "Saat Aralığı Paneli — 100 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Kuralın hangi saat aralığında geçerli olduğunu belirtir. Panelde 100 m değeri yazılıdır.",
+  "ruleTip": "Saat aralığına dikkat et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-16-100",
+  "name": "Okul Servisi Paneli — 100 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın okul servisleri için geçerli olduğunu belirtir. Panelde 100 m değeri yazılıdır.",
+  "ruleTip": "Okul servisi sürücüsü kurala uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-20-100",
+  "name": "Yol Çalışması Paneli — 100 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın geçici yol çalışması sırasında geçerli olduğunu belirtir. Panelde 100 m değeri yazılıdır.",
+  "ruleTip": "Geçici işaretlere uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-02-250",
+  "name": "Süre Paneli — 250 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Kuralın hangi süre boyunca geçerli olduğunu belirtir. Panelde 250 m değeri yazılıdır.",
+  "ruleTip": "Süre bitinceye kadar kurala uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-06-250",
+  "name": "Dingil Sayısı Paneli — 250 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Kısıtlamanın dingil sayısına göre olduğunu belirtir. Panelde 250 m değeri yazılıdır.",
+  "ruleTip": "Aracının dingil sayısını kontrol et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-10-250",
+  "name": "Hız Paneli — 250 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın geçerli olduğu hız değerini belirtir. Panelde 250 m değeri yazılıdır.",
+  "ruleTip": "Paneldeki hız sınırına uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-14-250",
+  "name": "Özürlü Araç Paneli — 250 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın özürlü araçlar için geçerli olduğunu belirtir. Panelde 250 m değeri yazılıdır.",
+  "ruleTip": "Özürlü araç kartını göster. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-18-250",
+  "name": "Kış Koşulu Paneli — 250 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın kış aylarında geçerli olduğunu belirtir. Panelde 250 m değeri yazılıdır.",
+  "ruleTip": "Kış aylarında kurala uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-22-250",
+  "name": "Yön Belirtme Paneli — 250 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın hangi yön veya şerit için geçerli olduğunu belirtir. Panelde 250 m değeri yazılıdır.",
+  "ruleTip": "Belirtilen yöne dikkat et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-04-500",
+  "name": "Yön Oku Paneli — 500 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın hangi yön için geçerli olduğunu belirtir. Panelde 500 m değeri yazılıdır.",
+  "ruleTip": "Ok yönüne dikkat et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-08-500",
+  "name": "Yükseklik Paneli — 500 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Araç yüksekliği sınırını belirtir. Panelde 500 m değeri yazılıdır.",
+  "ruleTip": "Aracının yüksekliğini kontrol et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-12-500",
+  "name": "Saat Aralığı Paneli — 500 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Kuralın hangi saat aralığında geçerli olduğunu belirtir. Panelde 500 m değeri yazılıdır.",
+  "ruleTip": "Saat aralığına dikkat et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-16-500",
+  "name": "Okul Servisi Paneli — 500 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın okul servisleri için geçerli olduğunu belirtir. Panelde 500 m değeri yazılıdır.",
+  "ruleTip": "Okul servisi sürücüsü kurala uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-20-500",
+  "name": "Yol Çalışması Paneli — 500 m",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın geçici yol çalışması sırasında geçerli olduğunu belirtir. Panelde 500 m değeri yazılıdır.",
+  "ruleTip": "Geçici işaretlere uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-02-1k",
+  "name": "Süre Paneli — 1 km",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Kuralın hangi süre boyunca geçerli olduğunu belirtir. Panelde 1 km değeri yazılıdır.",
+  "ruleTip": "Süre bitinceye kadar kurala uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-06-1k",
+  "name": "Dingil Sayısı Paneli — 1 km",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Kısıtlamanın dingil sayısına göre olduğunu belirtir. Panelde 1 km değeri yazılıdır.",
+  "ruleTip": "Aracının dingil sayısını kontrol et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-10-1k",
+  "name": "Hız Paneli — 1 km",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın geçerli olduğu hız değerini belirtir. Panelde 1 km değeri yazılıdır.",
+  "ruleTip": "Paneldeki hız sınırına uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-14-1k",
+  "name": "Özürlü Araç Paneli — 1 km",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın özürlü araçlar için geçerli olduğunu belirtir. Panelde 1 km değeri yazılıdır.",
+  "ruleTip": "Özürlü araç kartını göster. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-18-1k",
+  "name": "Kış Koşulu Paneli — 1 km",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın kış aylarında geçerli olduğunu belirtir. Panelde 1 km değeri yazılıdır.",
+  "ruleTip": "Kış aylarında kurala uy. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-22-1k",
+  "name": "Yön Belirtme Paneli — 1 km",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın hangi yön veya şerit için geçerli olduğunu belirtir. Panelde 1 km değeri yazılıdır.",
+  "ruleTip": "Belirtilen yöne dikkat et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-04-2k",
+  "name": "Yön Oku Paneli — 2 km",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Levhanın hangi yön için geçerli olduğunu belirtir. Panelde 2 km değeri yazılıdır.",
+  "ruleTip": "Ok yönüne dikkat et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-08-2k",
+  "name": "Yükseklik Paneli — 2 km",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Araç yüksekliği sınırını belirtir. Panelde 2 km değeri yazılıdır.",
+  "ruleTip": "Aracının yüksekliğini kontrol et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ },
+ {
+  "code": "E-12-2k",
+  "name": "Saat Aralığı Paneli — 2 km",
+  "group": "Varyasyon/Ek Paneller",
+  "description": "Kuralın hangi saat aralığında geçerli olduğunu belirtir. Panelde 2 km değeri yazılıdır.",
+  "ruleTip": "Saat aralığına dikkat et. Paneli levhayla birlikte oku.",
+  "imageUrl": "assets/signs/ek-panel.svg"
+ }
+]

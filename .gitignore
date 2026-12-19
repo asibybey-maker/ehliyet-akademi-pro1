@@ -1,0 +1,13 @@
+node_modules/
+www/
+android/
+ios/
+site/
+site-manifest.json
+app-source.zip
+server.log
+server.pid
+*.apk
+*.aab
+# Sunucu dosyaları gizli imzalama anahtarı içerir; repoya gönderilmez.
+server-src/

@@ -1,0 +1,9 @@
+{
+  "appId": "com.ehliyet.akademipro",
+  "appName": "Ehliyet Akademi Pro",
+  "webDir": "www",
+  "backgroundColor": "#0b1220",
+  "android": {
+    "allowMixedContent": false
+  }
+}

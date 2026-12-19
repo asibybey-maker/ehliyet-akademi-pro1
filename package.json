@@ -1,0 +1,20 @@
+{
+  "name": "ehliyet-akademi-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build:www": "node scripts/build-www.mjs",
+    "generate:bank": "node scripts/generate-bank.mjs",
+    "validate:bank": "node scripts/generate-bank.mjs --check",
+    "cap:sync": "npm run build:www && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1"
+  }
+}

@@ -12,10 +12,14 @@ jobs:
     timeout-minutes: 40
 
     steps:
+      - name: Kaynak kodu indir
+        uses: actions/checkout@v4
+
       - name: Node.js 22 kur
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: npm
 
       - name: Java 21 kur
         uses: actions/setup-java@v4
@@ -31,21 +35,21 @@ jobs:
           yes | sdkmanager --licenses > /dev/null || true
           sdkmanager --install "platform-tools" "platforms;android-36" "build-tools;36.0.0"
 
-      - name: Uygulama kaynağını indir
+      - name: Uygulama kaynağını hazırla
         run: |
           set -e
-          curl -fsSL -o /tmp/app-source.zip "https://ehliyet-akademi-pro-xlcp4y-preview.freebuff.site/app-source.zip"
-          unzip -q /tmp/app-source.zip -d app
-          mkdir -p www
-          mv app/index.html app/manifest.webmanifest app/sw.js app/icon.svg app/src www/
-          if [ -d app/assets ]; then mv app/assets www/; fi
-          cp app/capacitor.config.json .
-          ls www
+          if [ ! -f src/main.js ]; then
+            echo "Kaynak repoda yok; yayınlanan kaynak paketi indiriliyor."
+            curl -fsSL -o /tmp/app-source.zip "https://ehliyet-akademi-pro-xlcp4y-preview.freebuff.site/app-source.zip"
+            unzip -q -o /tmp/app-source.zip -d .
+          fi
+          ls src | head
 
-      - name: Capacitor araçlarını kur
-        run: |
-          npm init -y > /dev/null
-          npm install --no-audit --no-fund @capacitor/core@8.7.1 @capacitor/cli@8.7.1 @capacitor/android@8.7.1
+      - name: Bağımlılıkları kur
+        run: npm ci --no-audit --no-fund
+
+      - name: Web dosyalarını hazırla (www/)
+        run: npm run build:www
 
       - name: Android projesini oluştur
         run: |
