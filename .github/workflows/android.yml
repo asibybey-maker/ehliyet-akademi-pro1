@@ -25,8 +25,11 @@ jobs:
 
       - name: Android SDK kur
         uses: android-actions/setup-android@v3
-        with:
-          packages: "platform-tools platforms;android-36 build-tools;36.0.0"
+
+      - name: Android SDK lisansları ve bileşenleri
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager --install "platform-tools" "platforms;android-36" "build-tools;36.0.0"
 
       - name: Uygulama kaynağını indir
         run: |
@@ -35,7 +38,9 @@ jobs:
           unzip -q /tmp/app-source.zip -d app
           mkdir -p www
           mv app/index.html app/manifest.webmanifest app/sw.js app/icon.svg app/src www/
+          if [ -d app/assets ]; then mv app/assets www/; fi
           cp app/capacitor.config.json .
+          ls www
 
       - name: Capacitor araçlarını kur
         run: |
@@ -47,11 +52,61 @@ jobs:
           npx cap add android
           npx cap sync android
 
+      - name: Maven ayna ayarı (429 hatasına karşı)
+        run: |
+          mkdir -p ~/.gradle/init.d
+          cat > ~/.gradle/init.d/mirror.gradle <<'EOF'
+          import org.gradle.api.artifacts.repositories.MavenArtifactRepository
+          def MIRROR = 'https://maven-central.storage-download.googleapis.com/maven2/'
+          def ALT = 'https://maven.aliyun.com/repository/central'
+          def rewrite = { repos ->
+              repos.all { repo ->
+                  if (repo instanceof MavenArtifactRepository) {
+                      def u = repo.url.toString()
+                      if (u.startsWith('https://repo.maven.apache.org/maven2') || u.startsWith('https://repo1.maven.org/maven2')) {
+                          repo.url = MIRROR
+                      }
+                  }
+              }
+          }
+          def addAlt = { repos ->
+              try { repos.maven { url = ALT } } catch (e) {}
+          }
+          beforeSettings { settings ->
+              rewrite(settings.pluginManagement.repositories)
+              addAlt(settings.pluginManagement.repositories)
+              rewrite(settings.dependencyResolutionManagement.repositories)
+              addAlt(settings.dependencyResolutionManagement.repositories)
+          }
+          settingsEvaluated { settings ->
+              rewrite(settings.pluginManagement.repositories)
+              rewrite(settings.dependencyResolutionManagement.repositories)
+          }
+          allprojects {
+              buildscript { rewrite(repositories) }
+              rewrite(repositories)
+          }
+          EOF
+          cat >> ~/.gradle/gradle.properties <<'EOF'
+          org.gradle.internal.repository.max.retries=5
+          org.gradle.internal.repository.initial.backoff=1000
+          EOF
+          cat ~/.gradle/init.d/mirror.gradle
+
       - name: APK derle
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          for i in 1 2 3; do
+            echo "=== Derleme denemesi $i ==="
+            if ./gradlew assembleDebug --no-daemon --stacktrace; then
+              exit 0
+            fi
+            echo "Deneme $i başarısız, 20 saniye sonra tekrar denenecek..."
+            sleep 20
+          done
+          echo "APK derleme 3 denemede de başarısız oldu."
+          exit 1
 
       - name: APK'yı indirilebilir yap
         uses: actions/upload-artifact@v4
