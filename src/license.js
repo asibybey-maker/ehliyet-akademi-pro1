@@ -113,6 +113,7 @@ async function callServer(payload, timeoutMs = 20000) {
 
 export const ERROR_MESSAGES = {
   offline: 'İnternet bağlantısı yok. İlk aktivasyon için internete bağlan.',
+  bad_email: 'Geçerli bir e-posta adresi gir.',
   invalid_key: 'Lisans anahtarı geçersiz. Anahtarı kontrol et.',
   frozen: 'Bu lisans yönetici tarafından donduruldu.',
   blocked: 'Bu lisans anahtarı yönetici tarafından engellendi.',
@@ -208,9 +209,12 @@ export async function activateLicense(rawKey) {
     const code = (resp && resp.code) || 'server_error';
     return { ok: false, code, message: errText(code, resp && resp.message) };
   }
-  const cert = resp.cert;
-  if (!cert || !cert.payload || !cert.sig) return { ok: false, code: 'bad_cert', message: ERROR_MESSAGES.bad_cert };
+  return acceptCert(resp.cert);
+}
 
+// Sunucudan gelen imzalı belgeyi doğrular ve cihaza kaydeder.
+async function acceptCert(cert) {
+  if (!cert || !cert.payload || !cert.sig) return { ok: false, code: 'bad_cert', message: ERROR_MESSAGES.bad_cert };
   const valid = await verifyCert(cert);
   if (!valid) return { ok: false, code: 'bad_cert', message: ERROR_MESSAGES.bad_cert };
   if (cert.payload.deviceId !== getDeviceId()) return { ok: false, code: 'device_mismatch', message: ERROR_MESSAGES.device_mismatch };
@@ -223,6 +227,56 @@ export async function activateLicense(rawKey) {
   LS.setItem(K_CLOCK, String(Math.max(now, last)));
   LS.setItem(K_ONLINE, String(now));
   return evaluate();
+}
+
+// ---------- e-posta başvurusu ----------
+export function normalizeEmail(v) {
+  return String(v || '').trim().toLowerCase();
+}
+
+// E-posta ile lisans başvurusu gönder (yönetici paneline düşer, yöneticiye e-posta gider).
+export async function requestLicenseAccess(rawEmail) {
+  const email = normalizeEmail(rawEmail);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 120) {
+    return { ok: false, code: 'bad_email', message: ERROR_MESSAGES.bad_email };
+  }
+  if (navigator.onLine === false) return { ok: false, code: 'offline', message: ERROR_MESSAGES.offline };
+  let resp;
+  try {
+    resp = await callServer({ action: 'request_access', email, deviceId: getDeviceId(), deviceInfo: deviceInfo() });
+  } catch {
+    return { ok: false, code: 'offline', message: 'Lisans sunucusuna ulaşılamadı. İnternet bağlantını kontrol et veya biraz sonra tekrar dene.' };
+  }
+  if (!resp || resp.ok !== true) {
+    const code = (resp && resp.code) || 'server_error';
+    return { ok: false, code, message: errText(code, resp && resp.message) };
+  }
+  return { ok: true, status: resp.status || 'pending', key: resp.key || '' };
+}
+
+// Gönderilen e-posta başvurusunun durumunu sorar. Onaylandıysa imzalı belgeyi alır.
+export async function checkLicenseAccess(rawEmail) {
+  const email = normalizeEmail(rawEmail);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    return { ok: false, code: 'bad_email', message: ERROR_MESSAGES.bad_email };
+  }
+  if (navigator.onLine === false) return { ok: false, code: 'offline', message: ERROR_MESSAGES.offline };
+  let resp;
+  try {
+    resp = await callServer({ action: 'request_status', email, deviceId: getDeviceId(), deviceInfo: deviceInfo() });
+  } catch {
+    return { ok: false, code: 'offline', message: 'Sunucuya ulaşılamadı. İnternet bağlantını kontrol et.' };
+  }
+  if (!resp || resp.ok !== true) {
+    const code = (resp && resp.code) || 'server_error';
+    return { ok: false, code, message: errText(code, resp && resp.message) };
+  }
+  if (resp.status === 'approved' && resp.cert) {
+    const res = await acceptCert(resp.cert);
+    if (!res.ok) return { ok: false, code: res.code, message: res.message || errText(res.code) };
+    return { ok: true, status: 'approved' };
+  }
+  return { ok: true, status: resp.status || 'pending', key: resp.key || '' };
 }
 
 // Sunucuya lisansın hâlâ etkin olup olmadığını sor (dondurma/iptal/cihaz değişikliği için).

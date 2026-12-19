@@ -369,6 +369,11 @@ body.lic-locked .parrot-widget, body.lic-locked .chat-bar { display: none !impor
 .lic-card > p { text-align: center; }
 .lic-card .field { text-align: left; }
 .lic-card .field input { text-transform: uppercase; letter-spacing: 1px; font-weight: 700; text-align: center; }
+.lic-card .field input.email-input { text-transform: none; letter-spacing: 0; font-weight: 500; text-align: left; }
+.lic-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 4px; }
+.lic-tab { border: 0; background: transparent; color: var(--muted); font-size: .82rem; font-weight: 600; padding: 8px 6px; border-radius: 9px; cursor: pointer; }
+.lic-tab.on { background: var(--primary, #3b82f6); color: #fff; }
+.lic-card .hidden { display: none !important; }
 .lic-msg { min-height: 20px; margin-top: 10px; font-size: .84rem; text-align: center; color: var(--muted); }
 .lic-msg.err { color: var(--danger); font-weight: 600; }
 .lic-msg.ok { color: var(--accent); font-weight: 600; }
