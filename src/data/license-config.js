@@ -3,10 +3,10 @@
 // Adres düz metin olarak yazılmaz; Base64 ile kodlanır ve dört parçaya bölünür.
 // Not: Base64 gizleme (obfuscation) sağlar, gerçek şifreleme değildir.
 const LICENSE_SERVER_B64_PARTS = [
-  'aHR0cHM6Ly9zY3JpcHQuZ29vZ2xlLmNvbS9tYW',
-  'Nyb3Mvcy9BS2Z5Y2J6ZjF4cGVIbUh6bjZZS2lU',
-  'dklLVHNYakhPNllFRWtNbTZVZ0NCNVBROXB3ck',
-  'Y1TURxWnJOTDlYZjhtWFZtanRMOVdady9leGVj',
+  'aHR0cHM6Ly9zY3JpcHQuZ29vZ2xlLmNvbS9tYWNy',
+  'b3Mvcy9BS2Z5Y2J6b2c3M1lzUm52UmVWOGVHdi1t',
+  'SVVZcEpudXBjSF8tZ0ItX2ZuWkNpU1pmRC1FXzNi',
+  'NjFfUU5Fdk14NmktZHljRUJKUS9leGVj',
 ];
 function decodeLicenseServer() {
   try {
