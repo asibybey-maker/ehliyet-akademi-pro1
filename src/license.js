@@ -90,7 +90,14 @@ async function verifyCert(cert) {
 }
 
 // ---------- sunucu çağrısı ----------
+function netError(kind, detail) {
+  const e = new Error(detail || kind);
+  e.kind = kind;
+  return e;
+}
+
 async function callServer(payload, timeoutMs = 20000) {
+  if (!LICENSE_SERVER) throw netError('config', 'Sunucu adresi yapılandırılmamış.');
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
@@ -103,12 +110,28 @@ async function callServer(payload, timeoutMs = 20000) {
       redirect: 'follow',
       cache: 'no-store',
     });
-    if (!res.ok) throw new Error('HTTP ' + res.status);
     const text = await res.text();
-    try { return JSON.parse(text); } catch { throw new Error('Sunucu yanıtı okunamadı'); }
+    if (!res.ok) throw netError('http', 'Sunucu HTTP ' + res.status + ' yanıtı döndürdü.');
+    let data;
+    try { data = JSON.parse(text); } catch {
+      throw netError('parse', 'Sunucu JSON yerine beklenmeyen bir yanıt döndürdü.');
+    }
+    if (!data || typeof data !== 'object') throw netError('parse', 'Sunucu yanıtı beklenen biçimde değil.');
+    return data;
+  } catch (err) {
+    if (err && err.kind) throw err;
+    if (err && err.name === 'AbortError') throw netError('timeout', 'Sunucu 20 saniye içinde yanıt vermedi.');
+    throw netError('network', 'Lisans sunucusuna ulaşılamadı. İnternet bağlantını kontrol et.');
   } finally {
     clearTimeout(t);
   }
+}
+
+function callErrorText(err) {
+  if (err && err.kind === 'timeout') return 'Sunucu 20 saniye içinde yanıt vermedi. Biraz sonra tekrar dene.';
+  if (err && err.kind === 'config') return 'Sunucu adresi yapılandırılmamış. Uygulamayı güncelle.';
+  if (err && (err.kind === 'http' || err.kind === 'parse')) return err.message;
+  return 'Lisans sunucusuna ulaşılamadı. İnternet bağlantını kontrol et veya biraz sonra tekrar dene.';
 }
 
 export const ERROR_MESSAGES = {
@@ -129,7 +152,13 @@ export const ERROR_MESSAGES = {
 };
 
 function errText(code, fallback) {
-  return ERROR_MESSAGES[code] || fallback || ERROR_MESSAGES.server_error;
+  const detail = fallback ? String(fallback).trim() : '';
+  if (code === 'server_error') {
+    return detail ? (detail.startsWith('Sunucu') ? detail : 'Sunucu hatası: ' + detail) : ERROR_MESSAGES.server_error;
+  }
+  if (ERROR_MESSAGES[code]) return ERROR_MESSAGES[code];
+  if (detail) return detail;
+  return code ? `Sunucu beklenmeyen bir yanıt döndürdü (kod: ${code}).` : ERROR_MESSAGES.server_error;
 }
 
 // ---------- durum değerlendirme ----------
@@ -202,8 +231,8 @@ export async function activateLicense(rawKey) {
   let resp;
   try {
     resp = await callServer({ action: 'activate', key, deviceId: getDeviceId(), deviceInfo: deviceInfo() });
-  } catch {
-    return { ok: false, code: 'offline', message: 'Lisans sunucusuna ulaşılamadı. İnternet bağlantını kontrol et veya biraz sonra tekrar dene.' };
+  } catch (err) {
+    return { ok: false, code: err && err.kind === 'http' || err && err.kind === 'parse' ? 'server_error' : 'offline', message: callErrorText(err) };
   }
   if (!resp || resp.ok !== true) {
     const code = (resp && resp.code) || 'server_error';
@@ -244,8 +273,8 @@ export async function requestLicenseAccess(rawEmail) {
   let resp;
   try {
     resp = await callServer({ action: 'request_access', email, deviceId: getDeviceId(), deviceInfo: deviceInfo() });
-  } catch {
-    return { ok: false, code: 'offline', message: 'Lisans sunucusuna ulaşılamadı. İnternet bağlantını kontrol et veya biraz sonra tekrar dene.' };
+  } catch (err) {
+    return { ok: false, code: err && err.kind === 'http' || err && err.kind === 'parse' ? 'server_error' : 'offline', message: callErrorText(err) };
   }
   if (!resp || resp.ok !== true) {
     const code = (resp && resp.code) || 'server_error';
@@ -264,8 +293,8 @@ export async function checkLicenseAccess(rawEmail) {
   let resp;
   try {
     resp = await callServer({ action: 'request_status', email, deviceId: getDeviceId(), deviceInfo: deviceInfo() });
-  } catch {
-    return { ok: false, code: 'offline', message: 'Sunucuya ulaşılamadı. İnternet bağlantını kontrol et.' };
+  } catch (err) {
+    return { ok: false, code: err && err.kind === 'http' || err && err.kind === 'parse' ? 'server_error' : 'offline', message: callErrorText(err) };
   }
   if (!resp || resp.ok !== true) {
     const code = (resp && resp.code) || 'server_error';

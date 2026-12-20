@@ -86,9 +86,10 @@ export function renderLicenseGate(container, state, onChanged) {
       if (manual) { m.textContent = 'Yönetici onayı bekleniyor...'; m.className = 'lic-msg'; }
       return;
     }
-    if (res.code === 'offline') {
-      m.textContent = PENDING_TEXTS.offline;
-      m.className = 'lic-msg';
+    // Geçici ağ/sunucu hatalarında beklemeye devam et; yönetici onayı gelince ekran kendiliğinden açılsın.
+    if (res.code === 'offline' || res.code === 'server_error') {
+      m.textContent = res.message || PENDING_TEXTS.offline;
+      m.className = 'lic-msg err';
       return;
     }
     stopPoll();
